@@ -1,0 +1,224 @@
+@import "tailwindcss";
+
+/* Global Theme */
+@theme {
+  --color-primary: #111111;
+  --color-secondary: #977947;
+  --color-text: #5e5e5e;
+  --color-white: #ffffff;
+  --color-accent: #81673C;
+
+  /* Logo carousel: 40s = slow (increase for slower) */
+  --animate-marquee: marquee 40s linear infinite;
+
+  @keyframes marquee {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+}
+
+/* Fonts come from next/font in layout.js */
+@theme inline {
+  --font-heading: var(--font-cormorant), serif;
+  --font-body: var(--font-manrope), sans-serif;
+}
+
+/* Base */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    min-height: 100vh;
+    font-family: var(--font-body);
+    font-size: 15px;
+    font-weight: 400;
+    color: var(--color-text);
+    background: var(--color-white);
+    line-height: 1.6;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    font-weight: 500;
+    color: var(--color-primary);
+    line-height: 1.1;
+  }
+
+  p {
+    line-height: 1.7;
+  }
+}
+
+/* Container: overrides Tailwind's built-in container */
+@utility container {
+  width: 100%;
+  max-width: 1280px;
+  margin-inline: auto;
+  padding-inline: 13px;
+
+  @media (min-width: 641px) {
+    padding-inline: 20px;
+  }
+}
+
+/* Layout */
+@layer components {
+  .main {
+    width: 100%;
+  }
+}
+
+/* Heading Classes (use on any tag) */
+@layer components {
+  .heading-1 { font-size: clamp(46px, 1.5rem + 5vw, 82px); }
+  .heading-2 { font-size: clamp(36px, 1.2rem + 3.5vw, 56px); }
+  .heading-3 { font-size: clamp(28px, 1.2rem + 1.5vw, 36px); }
+  .heading-4 { font-size: clamp(22px, 1.2rem + 0.5vw, 24px); }
+}
+
+/* Buttons */
+@layer components {
+  .btn-primary,
+  .btn-secondary,
+  .btn-third {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-body);
+    font-size: 15px;
+    font-weight: 500;
+    text-transform: capitalize;
+    border-radius: 0;
+    cursor: pointer;
+    transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+  }
+
+  /* Primary Button */
+  .btn-primary,
+  .btn-secondary {
+    padding: 11px 17px;
+    border: 1px solid var(--color-primary);
+  }
+
+  .btn-primary {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+  }
+
+  /* Secondary Button */
+  .btn-secondary {
+    background-color: var(--color-white);
+    color: var(--color-primary);
+  }
+
+  .btn-primary:hover,
+  .btn-secondary:hover {
+    background-color: var(--color-secondary);
+    border-color: var(--color-secondary);
+    color: var(--color-white);
+  }
+
+  /* Third Button - Text with Bottom Border */
+  .btn-third {
+    padding: 0 0 10px;
+    background-color: transparent;
+    color: var(--color-primary);
+    letter-spacing: 0.04em;
+    border: none;
+    border-bottom: 1px solid var(--color-secondary);
+  }
+
+  .btn-third:hover {
+    color: var(--color-secondary);
+  }
+
+  /* Keyboard focus */
+  .btn-primary:focus-visible,
+  .btn-secondary:focus-visible,
+  .btn-third:focus-visible {
+    outline: 2px solid var(--color-secondary);
+    outline-offset: 2px;
+  }
+}
+
+/* Header */
+@layer components {
+  .header {
+    width: 100%;
+    background: var(--color-white);
+  }
+
+  /* Menu link (mobile: plain text, no line) */
+  .nav-link {
+    position: relative;
+    display: block;
+    padding: 8px 0;
+    font-family: var(--font-body);
+    font-size: 15px;
+    font-weight: 400;
+    text-transform: capitalize;
+    color: var(--color-primary);
+    transition: color 0.3s ease;
+  }
+
+  .nav-link:hover,
+  .nav-link.active {
+    color: var(--color-accent);
+  }
+
+  /* Desktop: bottom line grows from left to right */
+  @media (min-width: 1024px) {
+    .nav-link {
+      display: inline-block;
+      padding: 0 0 8px;
+    }
+
+    .nav-link::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 100%;
+      height: 1px;
+      background-color: var(--color-accent);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.3s ease;
+    }
+
+    .nav-link:hover::after,
+    .nav-link.active::after {
+      transform: scaleX(1);
+    }
+  }
+}
+
+  /* Banner background images */
+
+@keyframes banner-fade {
+  0%      { opacity: 0; z-index: 2; }   /* new image starts fading in on top */
+  3.33%   { opacity: 1; z-index: 2; }   /* fully visible after 0.5s */
+  3.34%   { opacity: 1; z-index: 1; }
+  36.67%  { opacity: 1; z-index: 1; }   /* stays until the next image has fully faded in */
+  36.7%   { opacity: 0; z-index: 0; }   /* then disappears under the new one */
+  100%    { opacity: 0; z-index: 0; }
+}
+
+.banner-item {
+  opacity: 0;
+  z-index: 0;
+  animation: banner-fade 15s linear infinite;
+}
+
+/* Delays: the first image is already visible when the page opens (-0.5s skips its fade-in) */
+.banner-item:nth-child(1) { animation-delay: -0.5s; }
+.banner-item:nth-child(2) { animation-delay: 4.5s; }
+.banner-item:nth-child(3) { animation-delay: 9.5s; }
+
+/* Visitors who turned off animation: show only the first image, no movement */
+@media (prefers-reduced-motion: reduce) {
+  .banner-item { animation: none; }
+  .banner-item:nth-child(1) { opacity: 1; }
+}
