@@ -1,0 +1,13 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/about-us/page": "/about-us",
+  "/api/contact/route": "/api/contact",
+  "/contact-us/page": "/contact-us",
+  "/destinations/page": "/destinations",
+  "/favicon.ico/route": "/favicon.ico",
+  "/our-team/page": "/our-team",
+  "/page": "/",
+  "/projects/page": "/projects",
+  "/services/page": "/services"
+}
