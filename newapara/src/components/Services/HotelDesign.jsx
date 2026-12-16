@@ -20,20 +20,11 @@ export default function HotelDesign() {
         <section id="hotel-design" className="scroll-mt-32 bg-[#f7f7f7]">
             <div className="container grid grid-cols-1 gap-10 py-20 lg:grid-cols-2 lg:gap-16">
 
-                {/* Right image */}
-                <div className="relative order-1 min-h-[420px] overflow-hidden lg:order-2 lg:min-h-0">
-                    <Image
-                        src="/services/design-project-management.webp"
-                        alt="Hotel restaurant with city view at dusk"
-                        fill
-                        sizes="(min-width: 1024px) 50vw, 100vw"
-                        className="object-cover"
-                    />
-                </div>
+                
 
                 {/*content */}
 
-                <div className="order-2 lg:order-1">
+                <div className="order-2 lg:order-2">
                     <p className="text-[15px] font-medium uppercase tracking-[0.10em] text-text">
                         Hotel Design and Project Management
                     </p>
@@ -70,6 +61,17 @@ export default function HotelDesign() {
                         A coordinated project perspective that considers not only what a hotel
                         looks like, but how it will work.
                     </blockquote>
+                </div>
+
+                {/* Right image */}
+                <div className="relative order-1 min-h-[420px] overflow-hidden lg:order-1 lg:min-h-0">
+                    <Image
+                        src="/services/Design-Project-Management.webp"
+                        alt="Hotel restaurant with city view at dusk"
+                        fill
+                        sizes="(min-width: 1024px) 50vw, 100vw"
+                        className="object-cover"
+                    />
                 </div>
             </div>
         </section>

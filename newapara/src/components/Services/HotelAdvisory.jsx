@@ -24,7 +24,7 @@ export default function HotelAdvisory() {
                 {/* Left: image */}
                 <div className="relative min-h-[420px] overflow-hidden lg:min-h-0">
                     <Image
-                        src="/services/hotel-advisory.webp"
+                        src="/services/Hotel-Advisory.webp"
                         alt="Hotel exterior at dusk"
                         fill
                         sizes="(min-width: 1024px) 50vw, 100vw"

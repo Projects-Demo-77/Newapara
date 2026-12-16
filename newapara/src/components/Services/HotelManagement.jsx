@@ -23,7 +23,7 @@ export default function HotelManagement() {
                 {/* Left: image */}
                 <div className="relative min-h-[420px] overflow-hidden lg:min-h-0">
                     <Image
-                        src="/services/hotel-management.webp"
+                        src="/services/Hotel-Management.webp"
                         alt="Hotel entrance walkway at dusk"
                         fill
                         sizes="(min-width: 1024px) 50vw, 100vw"

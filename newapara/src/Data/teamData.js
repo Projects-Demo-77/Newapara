@@ -80,7 +80,7 @@ export const teamData = [
         bio: [
                  "Joining Apara in 2025, award-winning marketing leader Bronwen applies 18 years of luxury tourism expertise to strengthen brand presence and commercial demand across the portfolio. Previously Director of Marketing with Marriott International in Australia, she spent seven years leading major repositionings and openings, including JW Marriott Gold Coast Resort & Spa and JW Marriott Auckland, across JW Marriott, W Hotels, and Sheraton. She specializes in integrated marketing, PR, digital oversight, and strategic partnerships.",
              ],
-        image: "/team/bronwen-hemmings.webp",
+        image: "/team/Bronwen-Hemmings.webp",
     },
     {
         id: 8,
