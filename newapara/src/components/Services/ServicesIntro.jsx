@@ -10,11 +10,10 @@ export default function ServicesIntro() {
                 </p>
 
                 <h1 className="heading-1 mt-3">
-                    Strategic insight.
-                    <span className="block italic">Operational expertise.</span>
+                    An Integrated Approach
+                    <span className="block italic">to Hospitality Performance.</span>
                 </h1>
 
-                {/* max-w-[520px] = keeps the 2 lines like the design */}
                 <p className="mt-6 max-w-[550px] text-[15px] leading-[1.9]">
                     Four connected disciplines. A single ownership perspective. Support across
                     the lifecycle of your hospitality investment.

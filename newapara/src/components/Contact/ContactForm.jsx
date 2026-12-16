@@ -50,7 +50,6 @@ export default function ContactForm() {
     }
 
     return (
-        // lg:border-l = the vertical line, lg:pl-16 = space after it
         <div className="lg:border-l lg:border-[#E5E5E5] lg:pl-16">
             <h2 className="text-[34px] font-medium leading-[1.2]">Tell us about your asset</h2>
 

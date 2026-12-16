@@ -23,7 +23,7 @@ export default function Markets() {
 
                         {/* Left: region title + text */}
                         <div className={region.sticky ? "lg:sticky lg:top-32" : ""}>
-                            <h3 className="text-[52px] font-medium leading-[1.2]">{region.title}</h3>
+                            <h3 className="text-[43px] lg:text-[52px] font-medium leading-[1.2]">{region.title}</h3>
                             <p className="mt-4 max-w-[520px] text-[15px] leading-[1.9]">
                                 {region.text}
                             </p>

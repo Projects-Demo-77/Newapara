@@ -12,9 +12,9 @@ export default function People() {
                         Our People, Your Perspective
                     </p>
 
-                    <h2 className="heading-3 mt-4">
+                    <h2 className="heading-2 mt-4">
                         Commercial thinkers.
-                        <span className="block">Hospitality practitioners.</span>
+                        <span className="block">Hospitality experts.</span>
                     </h2>
                 </div>
 

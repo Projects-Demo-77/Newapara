@@ -11,12 +11,12 @@ export const journeyData = [
     },
     {
         year: "2024",
-        title: "Integrating Design",
+        title: "Design & Project Management",
         text: "Extended capabilities into design and project management, creating a seamless connection between ownership objectives, development decisions, operational requirements, and guest experience. This integrated approach ensures hospitality assets are designed and delivered with long-term performance in mind.",
     },
     {
         year: "Today",
-        title: "Full-Service Alignment",
+        title: "Fully Integrated Hospitality Platform",
         text: "Operating as a fully integrated hospitality advisory and management group across Asia-Pacific, Apara brings together advisory, asset management, design management, project management, and hotel operations to align strategy, execution, and performance throughout the hospitality asset lifecycle.",
     },
 ]

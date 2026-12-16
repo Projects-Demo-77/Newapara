@@ -4,7 +4,7 @@ import {servicesData} from '@/Data/servicesData.js'
 
 export default function Services() {
     return (
-        <section className="bg-white py-16 lg:pb-22">
+        <section className="bg-white py-16 lg:py-22">
             <div className="container">
 
                 {/* Top row */}
@@ -14,10 +14,10 @@ export default function Services() {
                         <p className="text-[15px] font-semibold uppercase tracking-[0.10em] text-text">
                             Our Integrated Services
                         </p>
-                        {/* heading-2 */}
+                        {/* heading */}
                         <h2 className="heading-2 mt-3">
-                            Expertise that connects.
-                            <span className="block">Value that endures.</span>
+                            Expertise Connected.
+                            <span className="block italic">Value Created.</span>
                         </h2>
                     </div>
 
@@ -27,9 +27,7 @@ export default function Services() {
                     </Link>
                 </div>
 
-                {/* Cards grid
-                    grid-cols-1 = mobile, sm:grid-cols-2 = tablet, lg:grid-cols-4 = desktop
-                    gap-6 = space between cards */}
+                {/* Cards grid */}
                 <div className="mt-10 grid grid-cols-1 gap-12 lg:gap-6 sm:grid-cols-2 lg:grid-cols-4">
 
                     {/* MAPPING: one card for every item in servicesData */}

@@ -19,7 +19,7 @@ export default function HotelAdvisory() {
     return (
         <section id="hotel-advisory" className="scroll-mt-32 bg-white py-1 lg:py-1">
             {/* container */}
-            <div className="container grid grid-cols-1 gap-10 border-y border-gray-300 py-18 lg:grid-cols-2 lg:gap-16">
+            <div className="container grid grid-cols-1 gap-10 py-20 lg:grid-cols-2 lg:gap-16">
 
                 {/* Left: image */}
                 <div className="relative min-h-[420px] overflow-hidden lg:min-h-0">
@@ -39,7 +39,7 @@ export default function HotelAdvisory() {
                     </p>
 
                     {/* heading */}
-                    <h2 className="heading-2 text-[46px] mt-3">
+                    <h2 className="heading-2 text-[43px] lg:text-[46px] mt-3">
                         Clarity for consequential
                         <span className="block">decisions.</span>
                     </h2>
@@ -52,8 +52,7 @@ export default function HotelAdvisory() {
 
                     {/* Points */}
                     <div className="mt-6">
-                        {/* MAPPING: one row for every item in the points list
-                            border-t = line above each row */}
+                        {/* MAPPING: one row for every item in the points list */}
                         {points.map((item) => (
                             <div key={item.title} className="border-t border-gray-300 py-4">
                                 <h3 className="font-body text-[15px] font-semibold text-primary">

@@ -39,7 +39,6 @@ export default function ProjectsList() {
                         Refine the selection
                     </p>
 
-                    {/* flex-wrap items-end gap-4 = dropdowns and button in one row, wrap on mobile */}
                     <div className="mt-3 flex flex-wrap items-end gap-6">
 
                         {/* Service dropdown */}
@@ -54,7 +53,7 @@ export default function ProjectsList() {
                                 id="service"
                                 value={service}
                                 onChange={(e) => setService(e.target.value)}
-                                className="mt-1 w-[190px] border border-gray-300 bg-white px-3 py-2 text-[15px] text-primary focus:outline-none focus-visible:border-secondary"
+                                className="mt-1 w-[280px] border border-gray-300 bg-white px-3 py-2 text-[15px] text-primary focus:outline-none focus-visible:border-secondary"
                             >
                                 <option value="all">All services</option>
                                 {/* MAPPING: one option for every service */}
@@ -86,7 +85,7 @@ export default function ProjectsList() {
                             </select>
                         </div>
 
-                        {/* CSS: btn-primary = dark button, gold on hover */}
+                        {/* btn-primary */}
                         <button type="button" onClick={reset} className="btn-primary py-[7px]">
                             Reset filters
                         </button>
@@ -104,7 +103,7 @@ export default function ProjectsList() {
 
                     {/* MAPPING: one card for every project that passes the filter */}
                     {filtered.map((item) => (
-                        <article key={item.id} className="group">
+                        <article key={item.id} className="group flex h-full flex-col">
 
                             {/* Image box */}
 
@@ -125,13 +124,12 @@ export default function ProjectsList() {
                             </div>
 
                             {/* Title */}
-                            <h3 className="mt-3 text-[42px] font-medium leading-[1.2]">{item.title}</h3>
+                            <h2 className="mt-3 text-[42px] font-medium leading-[1.2]">{item.title}</h2>
 
-                            <p className="mt-3 text-[15px] leading-[1.9]">{item.text}</p>
+                            <p className="mt-3 mb-6 text-[15px] leading-[1.9]">{item.text}</p>
 
-                            {/* Link with a line above it
-                                CSS: btn-third = text with gold bottom line */}
-                            <div className="mt-6 border-t border-gray-300 pt-4">
+                            {/* btn-third */}
+                            <div className="mt-auto border-t border-gray-300 pt-4">
                                 <Link href={item.link} className="btn-third text-[15px] font-semibold">
                                     Explore {item.service}
                                 </Link>

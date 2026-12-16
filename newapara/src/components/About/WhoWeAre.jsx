@@ -18,9 +18,13 @@ export default function WhoWeAre() {
                 {/* Right: two paragraphs */}
                 <div className="flex w-full flex-col gap-4">
                     <p className="text-[15px] leading-[1.9]">
-                        Apara was founded as a specialist hospitality advisory firm, with a focus on operator selection and asset management. Working alongside hotel owners, investors, 
-                        and developers, we helped identify the right brand and operating partners for each asset while providing the strategic oversight needed to maximise performance and enhance long-term value. Our approach combined commercial insight, 
-                        market intelligence, and data-driven analysis, ensuring that decisions were aligned with both ownership objectives and the unique positioning of each property.
+                        Apara was founded as a specialist hospitality advisory firm focusing on operator 
+                        selection and asset management. Working alongside hotel owners, investors, and 
+                        developers, we identified the right brand and operating partners for each asset 
+                        while providing the strategic oversight needed to maximise performance and enhance 
+                        long-term value. Our approach combined commercial insight, market intelligence, and 
+                        data-driven analysis, ensuring decisions aligned with ownership objectives and each 
+                        property’s unique positioning.
                     </p>
 
                     <p className="text-[15px] leading-[1.9]">

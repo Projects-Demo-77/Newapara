@@ -2,7 +2,7 @@ import Link from 'next/link'
 
 export default function Intro() {
     return (
-        <section className="bg-white py-16 lg:pt-24 lg:pb-8">
+        <section className="bg-[#f7f7f7] py-16 lg:pt-22 lg:pb-23">
             <div className="container">
                 {/* Heading*/}
                 <h2 className="heading-2">
@@ -10,9 +10,7 @@ export default function Intro() {
                     <span className="block italic">a considered approach.</span>
                 </h2>
 
-                {/* Paragraph
-                    mt-6 = space below the heading (moved here from the removed div)
-                    max-w-[960px] = keeps the lines a readable length */}
+                {/* Paragraph */}
                 <p className="mt-6 w-full text-[15px] leading-[1.9]">
                     Apara is an integrated, 360-degree hospitality advisory and management group
                     partnering with hotel owners, investors, and developers across Asia-Pacific.
@@ -25,8 +23,7 @@ export default function Intro() {
                     sustainable success.
                 </p>
 
-                {/* btn-third
-                    mt-8 = space above the button */}
+                {/* btn-third */}
                 <Link href="/about-us" className="btn-third mt-8 text-[15px] font-semibold">
                     Discover Apara 				
                 </Link>

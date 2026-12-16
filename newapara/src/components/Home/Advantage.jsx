@@ -67,8 +67,7 @@ export default function Advantage() {
                                         </span>
                                     </button>
 
-                                    {/* Text: smooth open and close
-                                        grid-rows-[1fr] = open, grid-rows-[0fr] = closed */}
+                                    {/* Text */}
                                     <div
                                         className={`grid transition-all duration-300 ${isOpen ? "grid-rows-[1fr]" : "grid-rows-[0fr]"}`}
                                     >
@@ -82,11 +81,6 @@ export default function Advantage() {
                             )
                         })}
                     </div>
-
-                    {/* btn-third */}
-                    {/* <Link href="/about-us" className="btn-third mt-8 font-semibold">
-                        Explore Our Approach
-                    </Link> */}
                 </div>
             </div>
         </section>

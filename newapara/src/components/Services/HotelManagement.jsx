@@ -17,8 +17,8 @@ const points = [
 
 export default function HotelManagement() {
     return (
-        <section id="hotel-management" className="scroll-mt-32 bg-white pb-17 lg:pb-17">
-            <div className="container grid grid-cols-1 gap-10 border-b border-gray-300 pb-17 lg:grid-cols-2 lg:gap-16">
+        <section id="hotel-management" className="scroll-mt-32 bg-[#f7f7f7] py-20 lg:py-20">
+            <div className="container grid grid-cols-1 gap-10 lg:grid-cols-2 lg:gap-16">
 
                 {/* Left: image */}
                 <div className="relative min-h-[420px] overflow-hidden lg:min-h-0">
@@ -38,7 +38,7 @@ export default function HotelManagement() {
                     </p>
 
                     {/* heading */}
-                    <h2 className="heading-3 mt-3 max-w-[460px]">
+                    <h2 className="heading-2 text-[43px] lg:text-[46px] mt-3 max-w-[460px]">
                         Operational expertise. Owner alignment.
                     </h2>
 
@@ -51,8 +51,7 @@ export default function HotelManagement() {
 
                     {/* Points */}
                     <div className="mt-6">
-                        {/* MAPPING: one row for every item in the points list
-                            border-t = line above each row */}
+                        {/* MAPPING: one row for every item in the points list */}
                         {points.map((item) => (
                             <div key={item.title} className="border-t border-gray-300 py-4">
                                 <h3 className="font-body text-[15px] font-semibold text-primary">

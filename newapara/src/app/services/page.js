@@ -14,10 +14,10 @@ export default function ServicesPage() {
   return (
     <>
       <ServicesIntro />
-      <HotelAdvisory />
-      <HotelDesign />
       <HotelManagement />
       <HotelAssetManagement />
+      <HotelDesign />
+      <HotelAdvisory />
       <CallToAction />
     </>
   );

@@ -16,11 +16,6 @@ export default function AboutIntro() {
                     <span className="block italic">An integrated perspective.</span>
                 </h1>
 
-                {/* <p className="mt-6 max-w-[670px] text-[15px] leading-[1.9]">
-                    Hospitality expertise that brings investment objectives, operational
-                    realities and the long-term potential of an asset into focus.
-                </p> */}
-
                 {/* Image */}
                 <div className="relative mt-14 aspect-[1280/420] overflow-hidden">
                     <Image

@@ -23,9 +23,6 @@ export default function Header() {
             <nav className="container flex flex-wrap lg:gap-[10px] justify-between items-center py-6">
 
                 <Link href="/">
-                    {/* width/height = real size of the logo file (change if different)
-                        h-10 w-auto = shown at 40px height
-                        preload = logo loads first (Next.js 16) */}
                     <Image
                         src="/logo/logo-apara-black.png"
                         width={1280}

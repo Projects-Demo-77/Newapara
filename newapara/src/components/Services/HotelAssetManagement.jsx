@@ -17,8 +17,8 @@ const points = [
 
 export default function HotelAssetManagement() {
     return (
-        <section id="hotel-asset-management" className="scroll-mt-32 bg-white pb-3 lg:pb-3">
-            <div className="container grid grid-cols-1 gap-10 border-gray-300 pb-17 lg:grid-cols-2 lg:gap-16">
+        <section id="hotel-asset-management" className="scroll-mt-32 bg-white py-20 lg:py-20">
+            <div className="container grid grid-cols-1 gap-10 border-gray-300 lg:grid-cols-2 lg:gap-16">
 
                 {/* image */}
                 <div className="relative order-1 min-h-[420px] overflow-hidden lg:order-2 lg:min-h-0">
@@ -31,14 +31,14 @@ export default function HotelAssetManagement() {
                     />
                 </div>
 
-                {/* Left on desktop: content */}
+                {/* Left content */}
                 <div className="order-2 lg:order-1">
                     <p className="text-[15px] font-medium uppercase tracking-[0.10em] text-text">
                         Hotel Asset Management
                     </p>
 
                     {/* heading */}
-                    <h2 className="heading-3 mt-3 max-w-[420px]">
+                    <h2 className="heading-2 text-[43px] lg:text-[46px] mt-3 max-w-[420px]">
                         Protect value. Improve performance.
                     </h2>
 
@@ -51,8 +51,7 @@ export default function HotelAssetManagement() {
 
                     {/* Points */}
                     <div className="mt-6">
-                        {/* MAPPING: one row for every item in the points list
-                            border-t = line above each row */}
+                        {/* MAPPING: one row for every item in the points list */}
                         {points.map((item) => (
                             <div key={item.title} className="border-t border-gray-300 py-4">
                                 <h3 className="font-body text-[15px] font-semibold text-primary">

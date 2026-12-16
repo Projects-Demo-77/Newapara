@@ -1,7 +1,6 @@
 import { Cormorant_Garamond, Manrope } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/Header/Header";
-import Footer from "@/components/Footer/Footer";
 import FooterMinimal from "@/components/Footer/FooterMinimal";
 
 // Heading font (same as before)

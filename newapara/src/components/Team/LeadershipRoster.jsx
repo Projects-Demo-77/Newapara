@@ -19,8 +19,7 @@ function TeamCard({person, index}) {
                 {/* Photo box */}
                 <div className="flex h-[264px] w-[220px] items-center justify-center bg-[#f7f7f7]">
 
-                    {/* Round photo only
- */}
+                    {/* Round photo only */}
                     <div
                         className={`relative h-[160px] w-[160px] overflow-hidden rounded-full ${
                             person.image ? "bg-[#f7f7f7]" : "bg-gray-300"
@@ -33,8 +32,8 @@ function TeamCard({person, index}) {
                                 fill
                                 sizes="160px"
                                 className={`rounded-full object-cover ${
-        person.preRounded ? "scale-[1.35] object-center" : "object-top"
-    }`}
+                                  person.preRounded ? "scale-[1.35] object-center" : "object-top"
+                             }`}
                             />
                         )}
                     </div>
@@ -104,7 +103,7 @@ export default function LeadershipRoster() {
             <div className="container">
 
                 {/* Heading */}
-                <div className="grid grid-cols-1 gap-6 border-b border-primary pb-16 md:grid-cols-2 md:items-end md:gap-16">
+                <div className="grid grid-cols-1 gap-6 border-b  border-primary pb-16 md:grid-cols-2 md:items-end md:gap-16">
                     <div>
                         <p className="text-[15px] font-semibold uppercase tracking-[0.10em] text-text">
                             Leadership Roster
@@ -123,8 +122,7 @@ export default function LeadershipRoster() {
                     </p>
                 </div>
 
-                {/* Team grid
-                    grid-cols-1 = mobile, md:grid-cols-2 = two columns on tablet and desktop */}
+                {/* Team grid */}
                 <div className="grid grid-cols-1 md:grid-cols-2">
 
                     {/* MAPPING: one card for every person in teamData */}

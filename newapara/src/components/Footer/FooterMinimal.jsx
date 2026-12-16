@@ -8,9 +8,9 @@ export default function Footer() {
 
                 {/* Column 1: LinkedIn */}
                 <div>
-                    <h4 className="font-body mb-3 text-[20px] tracking-[0.10em] font-semibold text-primary">
+                    <h3 className="font-body mb-3 text-[20px] tracking-[0.10em] font-semibold text-primary">
                         LinkedIn
-                    </h4>
+                    </h3>
 
                     <a
                         href="https://www.linkedin.com/company/apara-hotel-advisers/home/"
@@ -27,9 +27,9 @@ export default function Footer() {
 
                 {/* Column 2: contact */}
                 <div>
-                    <h4 className="font-body text-[19px] font-semibold uppercase tracking-[0.10em] text-primary">
+                    <h3 className="font-body text-[19px] font-semibold uppercase tracking-[0.10em] text-primary">
                         Connect With Us
-                    </h4>
+                    </h3>
 
                     <div className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-[0.72fr_1fr_1fr] md:gap-0">
 
@@ -70,9 +70,9 @@ export default function Footer() {
                 <div className="flex flex-col items-center gap-3 border-t border-gray-200 py-6 text-[14px] text-text lg:flex-row lg:justify-between">
                     <p>© 2026 Apara</p>
                     <p>Review preview · Final approvals pending</p>
-                    <Link href="/privacy-notice" className="duration-300 hover:text-secondary">
+                    {/* <Link href="/privacy-notice" className="duration-300 hover:text-secondary">
                         Privacy Notice
-                    </Link>
+                    </Link> */}
                 </div>
             </div>
         </footer>

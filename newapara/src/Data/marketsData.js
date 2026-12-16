@@ -10,11 +10,10 @@ export const marketsData = [
             {name: "Singapore", cities: ["Singapore", "Sentosa", "Robinson Road", "Middle Road", "Asia Square"]},
             {
                 name: "Thailand",
-                cities: ["Bangkok", "Chiang Mai", "Koh Samui", "Khao Lak", "Phuket", "Bangkok", "Khao Lak", "Koh Samui", "Krabi", "Bangkok", "Rayong", "Pattaya Beach", "Surat Thani", "Phuket - Kamala Beach", "Cha-am", "Phuket Yacht Club", "Pattaya"],
+                cities: ["Bangkok", "Chiang Mai", "Khao Lak", "Phuket", "Koh Samui", "Krabi", "Rayong", "Pattaya", "Surat Thani", "Cha-am"],
             },
         ],
     },
-
 
     {
         id: 2,
@@ -32,7 +31,7 @@ export const marketsData = [
         text: "Indonesia’s hospitality sector offers unmatched diversity—from Bali resorts and emerging destinations like Lombok, Belitung, and Yogyakarta to corporate hubs in Jakarta, Medan, and Surabaya—yet capturing it requires specialized local mastery. Apara bridges this gap with a bespoke advisory suite spanning operator selection, asset management, technical project oversight, and contract negotiations built for Indonesia’s multi-island market. By pairing global standards with hyper-local intelligence, Apara empowers hotel owners, institutional investors, and brand partners to navigate complexity.",
         sticky: false,
         countries: [
-            {name: "Indonesia", cities: ["Bali", "Bali - Ubud", "Bandung", "Bandung", "Balikpapan", "Batam", "Jakarta", "Lombok", "Labuan Bajo", "Manado", "Medan", "Pekanbaru", "Palembang", "Semarang", "Surabaya", "Yogyakarta"]},
+            {name: "Indonesia", cities: ["Bali", "Bandung", "Balikpapan", "Batam", "Jakarta", "Lombok", "Labuan Bajo", "Manado", "Medan", "Pekanbaru", "Palembang", "Semarang", "Surabaya", "Yogyakarta"]},
         ],
     },
 
@@ -42,7 +41,7 @@ export const marketsData = [
         text: "Vietnam’s fast-growing hospitality landscape is defined by its vibrant culinary heritage, dramatic coastal and highland geography, and an ambitious wave of large-scale resort and mixed-use development—Apara offers a unified, end-to-end advisory model built for every stage of your asset’s journey. From beachfront resorts in Da Nang and Phu Quoc to flagship urban hotels in Ho Chi Minh City and Hanoi, our bespoke services bridge authentic Vietnamese warmth with institutional-grade development, operator selection, hotel management, and asset management.",
         sticky: false,
         countries: [
-            {name: "Vietnam", cities: ["Danang", "Saigon", "Saigon"]},
+            {name: "Vietnam", cities: ["Danang", "Saigon"]},
         ],
     },
 
@@ -66,18 +65,6 @@ export const marketsData = [
             {name: "Taiwan", cities: ["Taipei", "Taichung"]},
         ],
     },
-
-
-
-    // {
-    //     id: 7,
-    //     title: "South Korea",
-    //     text: "A clear operating context matters as much as an international perspective.",
-    //     sticky: false,
-    //     countries: [
-    //         {name: "South Korea", cities: ["Seoul"]},
-    //     ],
-    // },
     {
         id: 7,
         title: "India",
@@ -110,7 +97,7 @@ export const marketsData = [
         sticky: false,
         countries: [
             {name: "Maldives", cities: ["Male", "Gaakoshibee", "Maa Oilli", "Thilafushi", "Hadahaa", "Reethi", "Meedhoo"]},
-            {name: "Seychelles", cities: ["Victoria", "Mahé"]},
+            // {name: "Seychelles", cities: ["Victoria", "Mahé"]},
         ],
     },
     {
@@ -119,7 +106,7 @@ export const marketsData = [
         text: "In Australia’s mature hospitality market, defined by relaxed, lifestyle-driven luxury, world-class culinary culture, and complex labor dynamics. Apara delivers specialized hotel advisory, rebranding, repositioning, and asset management tailored to maximize asset value. From coastal resorts on the Gold Coast to flagship urban hotels in Sydney, Brisbane, and Melbourne, our bespoke services pair design-led brand transformation with disciplined operational efficiency to drive sustainable returns.",
         sticky: false,
         countries: [
-            {name: "Australia", cities: ["Brisbane", "Sydney", "Melbourne"]},
+            {name: "Australia", cities: ["Brisbane","Gold Coast", "Sydney", "Melbourne"]},
         ],
     },
 ]
