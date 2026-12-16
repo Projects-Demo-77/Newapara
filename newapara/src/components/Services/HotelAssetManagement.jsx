@@ -23,7 +23,7 @@ export default function HotelAssetManagement() {
                 {/* image */}
                 <div className="relative order-1 min-h-[420px] overflow-hidden lg:order-2 lg:min-h-0">
                     <Image
-                        src="/services/Hotel-Asset-Management.webp"
+                        src="/services/hotel-asset-management.webp"
                         alt="Hotel tower in a city skyline"
                         fill
                         sizes="(min-width: 1024px) 50vw, 100vw"

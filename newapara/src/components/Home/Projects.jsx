@@ -23,7 +23,7 @@ export default function Projects() {
                     {/* Image 1 */}
                     <Link href="/projects" className="group relative block aspect-[467/328] overflow-hidden">
                         <Image
-                            src="/home/Projects-2.webp"
+                            src="/home/projects-2.webp"
                             alt="Hotel city view at dusk"
                             fill
                             sizes="(min-width: 768px) 50vw, 100vw"
@@ -34,7 +34,7 @@ export default function Projects() {
                     {/* Image 2 */}
                     <Link href="/projects" className="group relative block aspect-[467/328] overflow-hidden">
                         <Image
-                            src="/home/Projects-1.webp"
+                            src="/home/projects-1.webp"
                             alt="Island resort with overwater villas"
                             fill
                             sizes="(min-width: 768px) 50vw, 100vw"

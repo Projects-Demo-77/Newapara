@@ -23,7 +23,7 @@ export default function HotelDesign() {
                 {/* Right image */}
                 <div className="relative order-1 min-h-[420px] overflow-hidden lg:order-2 lg:min-h-0">
                     <Image
-                        src="/services/Design-Project-Management.webp"
+                        src="/services/design-project-management.webp"
                         alt="Hotel restaurant with city view at dusk"
                         fill
                         sizes="(min-width: 1024px) 50vw, 100vw"

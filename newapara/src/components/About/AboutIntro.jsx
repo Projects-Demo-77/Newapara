@@ -19,7 +19,7 @@ export default function AboutIntro() {
                 {/* Image */}
                 <div className="relative mt-14 aspect-[1280/420] overflow-hidden">
                     <Image
-                        src="/about/About-apara.webp"
+                        src="/about/about-apara.webp"
                         alt="Apara hotel suite interior"
                         fill
                         sizes="(min-width: 1280px) 1240px, 100vw"
